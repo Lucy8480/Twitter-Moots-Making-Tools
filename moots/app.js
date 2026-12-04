@@ -45,7 +45,7 @@
   define('Hand drawing','手書き','Hand drawing','Dibujo a mano');
   define('투명 PNG를 골라 캔버스에 바로 추가합니다.','透過PNGを選ぶとキャンバスに直接追加されます。','Choose transparent PNGs to add them directly to the canvas.','Elige PNG transparentes para añadirlos directamente al lienzo.');
   define('원신','原神','Genshin Impact','Genshin Impact');
-  define('images/Genshin Impact 폴더의 캐릭터를 중앙 이미지 영역에 적용합니다.','images/Genshin Impactフォルダーの画像を中央エリアに設定します。','Choose an image from images/Genshin Impact for the center panel.','Elige una imagen de images/Genshin Impact para el panel central.');
+  define('캐릭터를 중앙 이미지 영역에 적용합니다.','キャラクターを中央の画像エリアに適用します。','Apply the character to the center image area.','Aplica el personaje al área de imagen central.');
   define('캐릭터 이름 검색','キャラクター名で検索','Search character names','Buscar personajes');
   define('폴더 선택','フォルダーを選択','Choose folder','Elegir carpeta');
   define('이미지 목록을 불러오는 중…','画像一覧を読み込み中…','Loading images…','Cargando imágenes…');
