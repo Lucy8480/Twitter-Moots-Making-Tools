@@ -19,20 +19,20 @@ Open the published website and start creating without installing anything.<br>
 
 ```bash
 Twitter-Moots-Making-Tools-master/
-├── README.md                 # Profile Studio user guide
+├── README.md                       # Profile Studio user guide
 └── moots/
-    ├── app.js                # Editing features and app behavior
-    ├── diagnostics.js        # Runtime and PNG export diagnostic logs
-    ├── genshin-manifest.js   # Genshin Impact image list
-    ├── tree-of-savior-manifest.js # TREE of SAVIOR image list
-    ├── html-to-image.min.js  # External library that renders the workspace as an image
-    ├── index.html            # Web app layout and UI text
-    ├── server.js             # Local development server
-    ├── style.css             # Visual design and responsive layout
-    ├── vercel.json           # Vercel deployment settings
+    ├── app.js                      # Editing features and app behavior
+    ├── diagnostics.js              # Runtime and PNG export diagnostic logs
+    ├── genshin-manifest.js         # Genshin Impact image list
+    ├── tree-of-savior-manifest.js  # TREE of SAVIOR image list
+    ├── html-to-image.min.js        # External library that renders the workspace as an image
+    ├── index.html                  # Web app layout and UI text
+    ├── server.js                   # Local development server
+    ├── style.css                   # Visual design and responsive layout
+    ├── vercel.json                 # Vercel deployment settings
     └── images/
-        ├── TREE of SAVIOR/   # TREE of SAVIOR images grouped by class
-        └── Genshin Impact/   # Genshin Impact images grouped by region
+        ├── TREE of SAVIOR/         # TREE of SAVIOR images grouped by class
+        └── Genshin Impact/         # Genshin Impact images grouped by region
 ```
 
 ## 2. Getting started
@@ -138,20 +138,20 @@ Profile Studio에서 사진과 글, 직접 만든 스티커를<br>
 
 ```bash
 Twitter-Moots-Making-Tools-master/
-├── README.md                 # 사용자용 Profile Studio 사용 안내
+├── README.md                       # 사용자용 Profile Studio 사용 안내
 └── moots/
-    ├── app.js                # 편집 기능과 앱 동작을 담당하는 JavaScript
-    ├── diagnostics.js        # 실행 및 PNG 내보내기 진단 로그 기록
-    ├── genshin-manifest.js   # 원신 이미지 목록
-    ├── tree-of-savior-manifest.js # 트리 오브 세이비어 이미지 목록
-    ├── html-to-image.min.js  # 작업 영역을 이미지로 변환하는 외부 라이브러리
-    ├── index.html            # 웹 앱의 화면 구성과 UI 문구
-    ├── server.js             # 로컬 실행용 서버
-    ├── style.css             # 화면 디자인과 반응형 레이아웃
-    ├── vercel.json           # Vercel 배포 설정
+    ├── app.js                      # 편집 기능과 앱 동작을 담당하는 JavaScript
+    ├── diagnostics.js              # 실행 및 PNG 내보내기 진단 로그 기록
+    ├── genshin-manifest.js         # 원신 이미지 목록
+    ├── tree-of-savior-manifest.js  # 트리 오브 세이비어 이미지 목록
+    ├── html-to-image.min.js        # 작업 영역을 이미지로 변환하는 외부 라이브러리
+    ├── index.html                  # 웹 앱의 화면 구성과 UI 문구
+    ├── server.js                   # 로컬 실행용 서버
+    ├── style.css                   # 화면 디자인과 반응형 레이아웃
+    ├── vercel.json                 # Vercel 배포 설정
     └── images/
-        ├── TREE of SAVIOR/   # 클래스별로 분류된 트리 오브 세이비어 이미지
-        └── Genshin Impact/   # 지역별로 분류된 원신 이미지
+        ├── TREE of SAVIOR/         # 클래스별로 분류된 트리 오브 세이비어 이미지
+        └── Genshin Impact/         # 지역별로 분류된 원신 이미지
 ```
 
 ## 2. 시작하기
@@ -257,20 +257,20 @@ Profile Studioで写真やテキスト、自作のステッカーを<br>
 
 ```bash
 Twitter-Moots-Making-Tools-master/
-├── README.md                 # Profile Studioのユーザーガイド
+├── README.md                       # Profile Studioのユーザーガイド
 └── moots/
-    ├── app.js                # 編集機能とアプリの動作
-    ├── diagnostics.js        # 実行時とPNG書き出しの診断ログ
-    ├── genshin-manifest.js   # 原神の画像一覧
-    ├── tree-of-savior-manifest.js # TREE of SAVIORの画像一覧
-    ├── html-to-image.min.js  # 作業領域を画像に変換する外部ライブラリ
-    ├── index.html            # ウェブアプリの画面構成とUIテキスト
-    ├── server.js             # ローカル実行用サーバー
-    ├── style.css             # デザインとレスポンシブレイアウト
-    ├── vercel.json           # Vercelのデプロイ設定
+    ├── app.js                      # 編集機能とアプリの動作
+    ├── diagnostics.js              # 実行時とPNG書き出しの診断ログ
+    ├── genshin-manifest.js         # 原神の画像一覧
+    ├── tree-of-savior-manifest.js  # TREE of SAVIORの画像一覧
+    ├── html-to-image.min.js        # 作業領域を画像に変換する外部ライブラリ
+    ├── index.html                  # ウェブアプリの画面構成とUIテキスト
+    ├── server.js                   # ローカル実行用サーバー
+    ├── style.css                   # デザインとレスポンシブレイアウト
+    ├── vercel.json                 # Vercelのデプロイ設定
     └── images/
-        ├── TREE of SAVIOR/   # クラス別に分類された画像
-        └── Genshin Impact/   # 地域別に分類された原神の画像
+        ├── TREE of SAVIOR/         # クラス別に分類された画像
+        └── Genshin Impact/         # 地域別に分類された原神の画像
 ```
 
 ## 2. はじめに
@@ -376,20 +376,20 @@ No necesitas instalar nada: abre el sitio web publicado y empieza a usarlo.<br>
 
 ```bash
 Twitter-Moots-Making-Tools-master/
-├── README.md                 # Guía de usuario de Profile Studio
+├── README.md                       # Guía de usuario de Profile Studio
 └── moots/
-    ├── app.js                # Funciones de edición y comportamiento de la aplicación
-    ├── diagnostics.js        # Registros de diagnóstico y exportación PNG
-    ├── genshin-manifest.js   # Lista de imágenes de Genshin Impact
-    ├── tree-of-savior-manifest.js # Lista de imágenes de TREE of SAVIOR
-    ├── html-to-image.min.js  # Biblioteca externa para convertir el área de trabajo en imagen
-    ├── index.html            # Diseño de la aplicación y textos de la interfaz
-    ├── server.js             # Servidor para ejecutar la aplicación localmente
-    ├── style.css             # Diseño visual y adaptación a distintos tamaños
-    ├── vercel.json           # Configuración de despliegue en Vercel
+    ├── app.js                      # Funciones de edición y comportamiento de la aplicación
+    ├── diagnostics.js              # Registros de diagnóstico y exportación PNG
+    ├── genshin-manifest.js         # Lista de imágenes de Genshin Impact
+    ├── tree-of-savior-manifest.js  # Lista de imágenes de TREE of SAVIOR
+    ├── html-to-image.min.js        # Biblioteca externa para convertir el área de trabajo en imagen
+    ├── index.html                  # Diseño de la aplicación y textos de la interfaz
+    ├── server.js                   # Servidor para ejecutar la aplicación localmente
+    ├── style.css                   # Diseño visual y adaptación a distintos tamaños
+    ├── vercel.json                 # Configuración de despliegue en Vercel
     └── images/
-        ├── TREE of SAVIOR/   # Imágenes de TREE of SAVIOR organizadas por clase
-        └── Genshin Impact/   # Imágenes de Genshin Impact organizadas por región
+        ├── TREE of SAVIOR/         # Imágenes de TREE of SAVIOR organizadas por clase
+        └── Genshin Impact/         # Imágenes de Genshin Impact organizadas por región
 ```
 
 ## 2. Primeros pasos
