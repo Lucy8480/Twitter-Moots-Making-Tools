@@ -7,7 +7,7 @@ https://twitter-moots-making-tools-moots.vercel.app/
 
 ## English
 
-<p align="center"><img src="https://raw.githubusercontent.com/Lucy8480/KuraiLuna4.github.io/refs/heads/master/images/ETC/2026-12-02%20045833.png" alt="Profile Studio user guide" width="300" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Lucy8480/KuraiLuna4.github.io/refs/heads/master/images/ETC/2026-12-02%20045833.png" alt="Profile Studio user guide" width="600" /></p>
 
 ## 1. Using Profile Studio
 
