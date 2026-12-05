@@ -15,6 +15,7 @@ const types = {
   '.avif': 'image/avif', '.bmp': 'image/bmp', '.ico': 'image/x-icon', '.svg': 'image/svg+xml'
 };
 const allowedImages = /\.(png|apng|jpe?g|webp|gif|avif|bmp|ico|svg)$/i;
+const treeCategoryOrder = ['Cleric Tree', 'Swordsman Tree', 'Wizard Tree', 'Archer Tree', 'Scout Tree', 'ETC'];
 
 async function listTreeImages(directory = treeImageDir) {
   const entries = await fs.promises.readdir(directory, { withFileTypes: true });
@@ -35,7 +36,11 @@ async function listTreeImages(directory = treeImageDir) {
       });
     }
   }
-  return images.sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+  const categoryRank = new Map(treeCategoryOrder.map((category, index) => [category, index]));
+  for (const image of images) {
+    if (!categoryRank.has(image.category)) categoryRank.set(image.category, categoryRank.size);
+  }
+  return images.sort((a, b) => categoryRank.get(a.category) - categoryRank.get(b.category) || a.name.localeCompare(b.name));
 }
 
 const genshinCategoryOrder = ['Travelers', 'Mondstadt', 'Liyue', 'Inazuma', 'Sumeru', 'Fontaine', 'Natlan', 'Nod-Krai', 'Snezhnaya'];
