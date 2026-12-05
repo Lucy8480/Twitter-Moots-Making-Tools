@@ -107,9 +107,9 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
 
     // Nod-Krai
 
-    {"category":"Natlan","name":"Columbina.png","path":"Natlan/Columbina.png"},
-    {"category":"Natlan","name":"Flins.jpg","path":"Natlan/Flins.jpg"},
-    {"category":"Natlan","name":"Linnea.jpg","path":"Natlan/Linnea.jpg"},
+    {"category":"Nod-Krai","name":"Columbina.png","path":"Nod-Krai/Columbina.png"},
+    {"category":"Nod-Krai","name":"Flins.jpg","path":"Nod-Krai/Flins.jpg"},
+    {"category":"Nod-Krai","name":"Linnea.jpg","path":"Nod-Krai/Linnea.jpg"},
 
     // Snezhnaya
 
