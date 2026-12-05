@@ -113,4 +113,7 @@ window.__TREE_OF_SAVIOR_IMAGE_MANIFEST__ =
     {"category":"ETC","name":"ETC2.png","path":"ETC/ETC2.png"},
     {"category":"ETC","name":"ETC3.png","path":"ETC/ETC3.png"},
 
+    // ETC2
+    {"category":"ETC2","name":"ETC3.png","path":"ETC/ETC3.png"},
+
 ];
