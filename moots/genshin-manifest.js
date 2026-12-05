@@ -67,7 +67,7 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Inazuma","name":"Kuki Shinobu.png","path":"Inazuma/Kuki Shinobu.png"},
     {"category":"Inazuma","name":"Sangonomiya Kokomi.png","path":"Inazuma/Sangonomiya Kokomi.png"},
     {"category":"Inazuma","name":"Sayu.png","path":"Inazuma/Sayu.png"},
-    {"category":"Inazuma","name":"Shikanoin Heizou.png","path":"Shikanoin Heizou.png"},
+    {"category":"Inazuma","name":"Shikanoin Heizou.png","path":"Inazuma/Shikanoin Heizou.png"},
     {"category":"Inazuma","name":"Thoma.png","path":"Inazuma/Thoma.png"},
     {"category":"Inazuma","name":"Yoimiya.png","path":"Inazuma/Yoimiya.png"},
     {"category":"Inazuma","name":"Arataki Itto.png","path":"Inazuma/Arataki Itto.png"},
