@@ -108,4 +108,10 @@ window.__TREE_OF_SAVIOR_IMAGE_MANIFEST__ =
     {"category":"Scout Tree","name":"Clown.png","path":"Scout Tree/Clown.png"},
     {"category":"Scout Tree","name":"Thaumaturge.png","path":"Scout Tree/Thaumaturge.png"},
 
+    // ETC
+
+    {"category":"ETC","name":"ETC1.png","path":"ETC/ETC1.png"},
+    {"category":"ETC","name":"ETC2.png","path":"ETC/ETC2.png"},
+    {"category":"ETC","name":"ETC3.png","path":"ETC/ETC3.png"},
+
 ];
