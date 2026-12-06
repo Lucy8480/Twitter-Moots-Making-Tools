@@ -9,12 +9,11 @@
   define('게임','ゲーム','Games','Juegos');
   define('게임 이미지','ゲーム画像','Game images','Imágenes de juegos');
   define('게임별 캐릭터 이미지를 골라 작업 영역에 적용합니다.','ゲームごとにキャラクター画像を選んでキャンバスに適用します。','Choose character images by game and apply them to the canvas.','Elige imágenes de personajes por juego y aplícalas al lienzo.');
-  define('게임 양식', 'Game template', 'ゲームテンプレート', 'Plantilla de juego');
+  define('게임 양식','ゲームテンプレート','Game templates','Plantillas de juegos');
   define('게임에 맞는 프로필 양식을 작업 영역에 적용합니다.','ゲームに合わせたプロフィールテンプレートをキャンバスに適用します。','Apply a profile template for your game to the canvas.','Aplica al lienzo una plantilla de perfil para tu juego.');
-  define('원신', 'Genshin Impact', '原神', 'Genshin Impact');
-  define('원신 프로필', 'Genshin Impact profile', '原神プロフィール', 'Perfil de Genshin Impact');
-  define('트리 오브 세이비어', 'Tree of Savior', 'ツリー・オブ・セイヴァー', 'Tree of Savior')
-  define('트리 오브 세이비어 프로필', 'Tree of Savior profile', 'ツリー・オブ・セイヴァープロフィール', 'Perfil de Tree of Savior');
+  define('원신','原神','Genshin Impact','Genshin Impact');
+  define('원신 프로필','原神プロフィール','Genshin Profile','Perfil de Genshin');
+  define('트리 오브 세이비어','ツリー・オブ・セイヴァー','TREE of SAVIOR','TREE of SAVIOR');
   define('양식을 선택하면 현재 작업 영역 레이어를 해당 기본 양식으로 바꿉니다. 실행 취소로 되돌릴 수 있습니다.','テンプレートを選ぶと現在のレイヤーが置き換わります。元に戻す操作で復元できます。','Choosing a template replaces the current canvas layers. Use Undo to restore them.','Al elegir una plantilla se reemplazan las capas actuales. Usa Deshacer para restaurarlas.');
   define('트리 오브 세이비어','ツリー・オブ・セイヴァー','TREE of SAVIOR','TREE of SAVIOR');
   define('직업 계열별 이미지를 펼쳐서 선택하세요','職業系統ごとに画像を開いて選択','Expand a class category to choose an image','Despliega una categoría de clase para elegir una imagen');
