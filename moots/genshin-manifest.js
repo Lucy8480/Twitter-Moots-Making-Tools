@@ -60,7 +60,7 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
 
     {"category":"Liyue","name":"Gaming.png","path":"Liyue/Gaming.png"},
     {"category":"Liyue","name":"Xianyun.png","path":"Liyue/Xianyun.png"},
-    {"category":"Liyue","name":"Lan Yan.png","path":"Liyue/Lan Yan.png"},
+    {"category":"Liyue","name":"Lan Yan.png","path":"Liyue/Lan-Yan.png"},
 
     // Inazuma
 
