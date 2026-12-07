@@ -138,12 +138,12 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Nod-Krai","name":"Flins.jpg","path":"Nod-Krai/Flins.jpg"},
     {"category":"Nod-Krai","name":"Linnea.jpg","path":"Nod-Krai/Linnea.jpg"},
 
-    {"category":"Nod-Krai","name":"Ineffa.jpg","path":"Nod-Krai/Ineffa.jpg"},
-    {"category":"Nod-Krai","name":"Aino.jpg","path":"Nod-Krai/Aino.jpg"},
-    {"category":"Nod-Krai","name":"Illuga.jpg","path":"Nod-Krai/Illuga.jpg"},
-    {"category":"Nod-Krai","name":"Nefer.jpg","path":"Nod-Krai/Nefer.jpg"},
-    {"category":"Nod-Krai","name":"Jahoda.jpg","path":"Nod-Krai/Jahoda.jpg"},
-    {"category":"Nod-Krai","name":"Lauma.jpg","path":"Nod-Krai/Lauma.jpg"},
+    {"category":"Nod-Krai","name":"Ineffa.png","path":"Nod-Krai/Ineffa.png"},
+    {"category":"Nod-Krai","name":"Aino.png","path":"Nod-Krai/Aino.png"},
+    {"category":"Nod-Krai","name":"Illuga.png","path":"Nod-Krai/Illuga.png"},
+    {"category":"Nod-Krai","name":"Nefer.png","path":"Nod-Krai/Nefer.png"},
+    {"category":"Nod-Krai","name":"Jahoda.png","path":"Nod-Krai/Jahoda.png"},
+    {"category":"Nod-Krai","name":"Lauma.png","path":"Nod-Krai/Lauma.png"},
 
     // Snezhnaya
 
