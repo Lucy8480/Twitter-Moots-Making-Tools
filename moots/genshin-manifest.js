@@ -145,6 +145,7 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Nod-Krai","name":"Jahoda.png","path":"Nod-Krai/Jahoda.png"},
     {"category":"Nod-Krai","name":"Lauma.png","path":"Nod-Krai/Lauma.png"},
 
+
     // Snezhnaya
 
     {"category":"Snezhnaya","name":"Pierro.png","path":"Snezhnaya/Pierro.png"},
