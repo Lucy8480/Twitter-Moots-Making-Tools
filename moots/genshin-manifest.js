@@ -163,7 +163,7 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Snezhnaya","name":"Vodyanitsa.jpg","path":"Snezhnaya/Vodyanitsa.jpg"},
     {"category":"Snezhnaya","name":"Alyosha.jpg","path":"Snezhnaya/Alyosha.jpg"},
 
-    {"category":"Snezhnaya","name":"Valeriy.jpg","path":"Snezhnaya/Valeriy.jpg"},
+    {"category":"Snezhnaya","name":"Valeriy.png","path":"Snezhnaya/Valeriy.png"},
 
     // ETC
 
