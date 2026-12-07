@@ -33,7 +33,6 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Mondstadt","name":"Razor.png","path":"Mondstadt/Razor.png"},
 
     {"category":"Mondstadt","name":"Prune.png","path":"Mondstadt/Prune.png"},
-    {"category":"Mondstadt","name":"Loen.png","path":"Mondstadt/Loen.png"},
 
 
     // Liyue
