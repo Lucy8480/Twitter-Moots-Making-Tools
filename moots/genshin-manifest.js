@@ -32,6 +32,10 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Mondstadt","name":"Durin.jpg","path":"Mondstadt/Durin.jpg"},
     {"category":"Mondstadt","name":"Razor.png","path":"Mondstadt/Razor.png"},
 
+    {"category":"Mondstadt","name":"Prune.png","path":"Mondstadt/Prune.png"},
+    {"category":"Mondstadt","name":"Loen.png","path":"Mondstadt/Loen.png"},
+
+
     // Liyue
 
     {"category":"Liyue","name":"Zhongli.png","path":"Liyue/Zhongli.png"},
@@ -54,6 +58,10 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Liyue","name":"Yanfei.png","path":"Liyue/Yanfei.png"},
     {"category":"Liyue","name":"Keqing.png","path":"Liyue/Keqing.png"},
 
+    {"category":"Liyue","name":"Gaming.png","path":"Liyue/Gaming.png"},
+    {"category":"Liyue","name":"Xianyun.png","path":"Liyue/Xianyun.png"},
+    {"category":"Liyue","name":"Lan Yan.png","path":"Liyue/Lan Yan.png"},
+
     // Inazuma
 
     {"category":"Inazuma","name":"Raiden Shogun.png","path":"Inazuma/Raiden Shogun.png"},
@@ -72,6 +80,8 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Inazuma","name":"Yoimiya.png","path":"Inazuma/Yoimiya.png"},
     {"category":"Inazuma","name":"Arataki Itto.png","path":"Inazuma/Arataki Itto.png"},
 
+    {"category":"Inazuma","name":"Chiori.png","path":"Inazuma/Chiori.png"},
+
     // Sumeru
 
     {"category":"Sumeru","name":"Nahida.png","path":"Sumeru/Nahida.png"},
@@ -88,6 +98,8 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Sumeru","name":"Tighnari.png","path":"Sumeru/Tighnari.png"},
     {"category":"Sumeru","name":"Wanderer.png","path":"Sumeru/Wanderer.png"},
 
+    {"category":"Sumeru","name":"Sethos.png","path":"Sumeru/Sethos.png"},
+
     // Fontaine
 
     {"category":"Fontaine","name":"Furina.png","path":"Fontaine/Furina.png"},
@@ -101,15 +113,37 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Fontaine","name":"Chevreuse.png","path":"Fontaine/Chevreuse.png"},
     {"category":"Fontaine","name":"Freminet.png","path":"Fontaine/Freminet.png"},
 
+    {"category":"Fontaine","name":"Emilie.png","path":"Fontaine/Emilie.png"},
+    {"category":"Fontaine","name":"Escoffier.png","path":"Fontaine/Escoffier.png"},
+
     // Natlan
 
+    {"category":"Natlan","name":"Mavuika.png","path":"Natlan/Mavuika.png"},
+    {"category":"Natlan","name":"Citlali.png","path":"Natlan/Citlali.png"},
+
     {"category":"Natlan","name":"Mualani.png","path":"Natlan/Mualani.png"},
+
+    {"category":"Natlan","name":"Xilonen.png","path":"Natlan/Xilonen.png"},
+    {"category":"Natlan","name":"Kachina.png","path":"Natlan/Kachina.png"},
+    {"category":"Natlan","name":"Kinich.png","path":"Natlan/Kinich.png"},
+    {"category":"Natlan","name":"Chasca.png","path":"Natlan/Chasca.png"},
+    {"category":"Natlan","name":"Ororon.png","path":"Natlan/Ororon.png"},
+    {"category":"Natlan","name":"Iansan.png","path":"Natlan/Iansan.png"},
+    {"category":"Natlan","name":"Varesa.png","path":"Natlan/Varesa.png"},
+    {"category":"Natlan","name":"Ifa.png","path":"Natlan/Ifa.png"},
 
     // Nod-Krai
 
     {"category":"Nod-Krai","name":"Columbina.png","path":"Nod-Krai/Columbina.png"},
     {"category":"Nod-Krai","name":"Flins.jpg","path":"Nod-Krai/Flins.jpg"},
     {"category":"Nod-Krai","name":"Linnea.jpg","path":"Nod-Krai/Linnea.jpg"},
+
+    {"category":"Nod-Krai","name":"Ineffa.png","path":"Nod-Krai/Ineffa.png"},
+    {"category":"Nod-Krai","name":"Aino.png","path":"Nod-Krai/Aino.png"},
+    {"category":"Nod-Krai","name":"Illuga.png","path":"Nod-Krai/Illuga.png"},
+    {"category":"Nod-Krai","name":"Nefer.png","path":"Nod-Krai/Nefer.png"},
+    {"category":"Nod-Krai","name":"Jahoda.png","path":"Nod-Krai/Jahoda.png"},
+    {"category":"Nod-Krai","name":"Lauma.png","path":"Nod-Krai/Lauma.png"},
 
     // Snezhnaya
 
@@ -129,11 +163,14 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
     {"category":"Snezhnaya","name":"Vodyanitsa.jpg","path":"Snezhnaya/Vodyanitsa.jpg"},
     {"category":"Snezhnaya","name":"Alyosha.jpg","path":"Snezhnaya/Alyosha.jpg"},
 
+    {"category":"Snezhnaya","name":"Valeriy.jpg","path":"Snezhnaya/Valeriy.jpg"},
+
     // ETC
 
     {"category":"ETC","name":"Dainsleif.png","path":"ETC/Dainsleif.png"},
     {"category":"ETC","name":"Aloy.png","path":"ETC/Aloy.png"},
     {"category":"ETC","name":"Hilichurl.jpg","path":"ETC/Hilichurl.jpg"},
+
 
 
 
