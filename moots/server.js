@@ -115,7 +115,7 @@ http.createServer((req, res) => {
   }
 
   const relative = pathname === '/' ? 'index.html' : pathname.replace(/^\//, '');
-  if (!['index.html', 'app.js', 'style.css', 'diagnostics.js', 'html-to-image.min.js', 'genshin-manifest.js', 'tree-of-savior-manifest.js'].includes(relative)) return send(res, 404, '페이지를 찾을 수 없습니다.');
+  if (!['index.html', 'app.js', 'style.css', 'diagnostics.js', 'html-to-image.min.js', 'genshin-manifest.js', 'tree-of-savior-manifest.js', 'existing-templates-manifest.js'].includes(relative)) return send(res, 404, '페이지를 찾을 수 없습니다.');
   const file = path.join(root, relative);
   fs.stat(file, (error, stat) => {
     if (error || !stat.isFile()) return send(res, 404, '페이지를 찾을 수 없습니다.');
