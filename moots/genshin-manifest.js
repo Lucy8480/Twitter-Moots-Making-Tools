@@ -146,6 +146,7 @@ window.__GENSHIN_IMAGE_MANIFEST__ = [
 
 
     // Snezhnaya
+    {"category":"Snezhnaya","name":"Snezhnaya.png","path":"Snezhnaya/Snezhnaya.png"},
 
     {"category":"Snezhnaya","name":"Pierro.png","path":"Snezhnaya/Pierro.png"},
     {"category":"Snezhnaya","name":"Capitano.png","path":"Snezhnaya/Capitano.png"},
